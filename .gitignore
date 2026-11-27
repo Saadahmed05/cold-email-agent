@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated drafts and lead data (may contain personal data)
+drafts*.csv
+drafts*.jsonl
+output/
+leads*.csv
+!skills/cold-email-agent/assets/sample_leads.csv
+
+# Packaging scratch (dist/cold-email-agent-agensi.zip is committed on purpose)
+dist/*-nested.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

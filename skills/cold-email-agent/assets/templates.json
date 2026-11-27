@@ -1,0 +1,39 @@
+{
+  "source": "25 GPT Prompts for Cold Outreach Agents (Cold Email Agent Starter Kit)",
+  "kinds": {
+    "email": "Cold email. Output uses Subject: / Body: lines.",
+    "follow_up": "Follow-up email. Output uses Subject: / Body: lines.",
+    "message": "Short pitch or outreach message. Output is the message text only.",
+    "dm": "Social DM (Twitter/X, LinkedIn). Output is the message text only.",
+    "subject_line": "Subject line ideas, one per line.",
+    "cta": "Call-to-action line(s) only.",
+    "rewrite": "Rewrites an existing message. Requires --message or --message-file."
+  },
+  "templates": [
+    {"id": 1, "kind": "email", "prompt": "Write a cold email to pitch video editing services to YouTubers."},
+    {"id": 2, "kind": "follow_up", "prompt": "Write a follow-up email after no reply in 3 days."},
+    {"id": 3, "kind": "rewrite", "prompt": "Rewrite this message in a fun, Gen Z tone."},
+    {"id": 4, "kind": "email", "prompt": "Pitch a SaaS product that saves time for startup founders."},
+    {"id": 5, "kind": "dm", "prompt": "Write a Twitter DM to offer branding services."},
+    {"id": 6, "kind": "email", "prompt": "Write a casual cold email offering newsletter design."},
+    {"id": 7, "kind": "subject_line", "prompt": "Write a subject line that gets 50%+ open rate."},
+    {"id": 8, "kind": "rewrite", "prompt": "Rephrase this email to sound less salesy."},
+    {"id": 9, "kind": "email", "prompt": "Write a cold email pitching SEO to local businesses."},
+    {"id": 10, "kind": "message", "prompt": "Cold message for offering website redesign."},
+    {"id": 11, "kind": "message", "prompt": "Write a cold email in 150 characters."},
+    {"id": 12, "kind": "follow_up", "prompt": "Follow-up message: \"Still interested?\""},
+    {"id": 13, "kind": "follow_up", "prompt": "Re-introduction email after 1 month."},
+    {"id": 14, "kind": "message", "prompt": "Pitch editing reels to influencers."},
+    {"id": 15, "kind": "email", "prompt": "Outreach to busy entrepreneurs for automation help."},
+    {"id": 16, "kind": "email", "prompt": "Cold email for B2B lead generation."},
+    {"id": 17, "kind": "subject_line", "prompt": "Subject lines with urgency but no spam."},
+    {"id": 18, "kind": "cta", "prompt": "Write a CTA that gets people to reply."},
+    {"id": 19, "kind": "message", "prompt": "Outreach message for ghostwriting services."},
+    {"id": 20, "kind": "email", "prompt": "Offer to audit website for free (and upsell later)."},
+    {"id": 21, "kind": "email", "prompt": "Cold email offering Notion workspace setup."},
+    {"id": 22, "kind": "dm", "prompt": "LinkedIn DM to pitch hiring assistant help."},
+    {"id": 23, "kind": "message", "prompt": "Short pitch for productized design service."},
+    {"id": 24, "kind": "message", "prompt": "Message to invite prospect to a discovery call."},
+    {"id": 25, "kind": "follow_up", "prompt": "Follow-up: \"Just checking - was this useful?\""}
+  ]
+}

@@ -1,0 +1,3 @@
+# Do-not-contact list: one email address or domain per line.
+alex@optout.example.com
+unsubscribed.example.com
